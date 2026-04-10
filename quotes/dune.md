@@ -6,3 +6,4 @@
 
 
 [A[A[A[D[D[D[D[D[D[D[D[D- "The spice must flow."
+- "Fear is the mind-killer."
